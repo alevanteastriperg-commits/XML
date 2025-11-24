@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informe sobre XML</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 25px;
+      line-height: 1.7;
+      background: #fafafa;
+      color: #333;
+    }
+    h1 {
+      font-size: 32px;
+      color: #2c3e50;
+      border-bottom: 3px solid #3498db;
+      padding-bottom: 10px;
+    }
+    h2 {
+      font-size: 26px;
+      color: #34495e;
+      margin-top: 25px;
+    }
+    h3 {
+      font-size: 20px;
+      color: #2c3e50;
+      margin-top: 20px;
+    }
+    p, li {
+      font-size: 17px;
+    }
+    ul {
+      margin-left: 25px;
+    }
+    code {
+      background: #f4f4f4;
+      padding: 10px;
+      border-radius: 8px;
+      display: block;
+      margin: 10px 0;
+      font-family: 'Consolas', monospace;
+      font-size: 15px;
+      border-left: 4px solid #3498db;
+    }
+    .section {
+      margin-bottom: 35px;
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    }
+  </style>
+</head>
+<body>
+  <h1>Informe sobre XML</h1>
+
+  <div class="section">
+    <h2>Introducción</h2>
+    <p>
+      En el ámbito de la informática y las tecnologías de la información, el intercambio eficiente y estructurado de datos es una necesidad fundamental. A medida que los sistemas evolucionan y se conectan entre sí, surge la necesidad de un formato universal que permita transmitir información de manera clara, estandarizada y comprensible para humanos y máquinas. En este contexto aparece XML (Extensible Markup Language), un lenguaje de marcado diseñado por el W3C para facilitar la creación, almacenamiento y transporte de datos.
+    </p>
+    <p>
+      XML destaca por su capacidad para representar información de forma jerárquica mediante etiquetas definidas por el usuario. Esta flexibilidad lo convierte en una herramienta clave para la interoperabilidad entre sistemas, permitiendo que aplicaciones desarrolladas en distintos lenguajes o plataformas puedan comunicarse de manera efectiva.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>¿Qué es XML?</h2>
+    <p>
+      XML es un lenguaje de marcado que permite crear etiquetas personalizadas para describir datos. A diferencia de HTML, que se enfoca en la presentación visual, XML se centra exclusivamente en estructurar información, lo que facilita su comprensión tanto para personas como para sistemas informáticos. Su estructura basada en texto plano permite que los datos puedan ser almacenados, editados y transmitidos con facilidad.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Características principales de XML</h2>
+
+    <h3>1. Lenguaje extensible</h3>
+    <p>XML permite crear etiquetas propias según las necesidades del usuario o la aplicación.</p>
+    <pre>&lt;empresa&gt;
+&lt;empleado&gt;
+&lt;nombre&gt;Luis&lt;/nombre&gt;
+&lt;puesto&gt;Developer&lt;/puesto&gt;
+&lt;/empleado&gt;
+&lt;/empresa&gt;</pre>
+
+    <h3>2. Estructura jerárquica</h3>
+    <p>Organiza los datos como un árbol formado por elementos padres e hijos.</p>
+
+    <h3>3. Legible por humanos y máquinas</h3>
+    <p>Su sintaxis clara facilita la lectura manual y el procesamiento automático.</p>
+
+    <h3>4. Independiente de plataformas y lenguajes</h3>
+    <p>Puede utilizarse en Java, Python, C#, PHP, C++, entre otros.</p>
+
+    <h3>5. Basado en texto plano</h3>
+    <p>Es fácil de comprimir, enviar y editar con cualquier herramienta.</p>
+
+    <h3>6. Separación entre datos y presentación</h3>
+    <p>Se centra en los datos, permitiendo combinarlos con tecnologías como XSL o CSS.</p>
+  </div>
+
+  <div class="section">
+    <h2>Usos principales de XML</h2>
+
+    <h3>1. Intercambio de datos entre aplicaciones</h3>
+    <p>Amplio uso en banca, salud, telecomunicaciones y comercio electrónico.</p>
+
+    <h3>2. Archivos de configuración</h3>
+    <p>Utilizado en .NET (<em>web.config</em>), Android, Tomcat, Maven y Spring.</p>
+
+    <h3>3. Almacenamiento de datos estructurados</h3>
+    <p>Ideal para catálogos, preferencias o configuraciones ligeras.</p>
+
+    <h3>4. Servicios Web (SOAP)</h3>
+    <p>Base para solicitudes, respuestas y manejo de errores.</p>
+
+    <h3>5. Transferencia de información en Internet</h3>
+    <p>Usado en RSS, Atom, Sitemap XML y SVG.</p>
+
+    <h3>6. Representación de documentos</h3>
+    <p>Formatos como DOCX, XLSX y PPTX son archivos XML comprimidos.</p>
+
+    <h3>7. Estandarización de información</h3>
+    <p>Usado para facturación electrónica, formularios, impuestos y más.</p>
+  </div>
+
+  <div class="section">
+    <h2>Ventajas de XML</h2>
+    <ul>
+      <li>Flexible y adaptable.</li>
+      <li>Estándar internacional ampliamente soportado.</li>
+      <li>Legible para humanos y máquinas.</li>
+      <li>Validable con DTD o XSD.</li>
+      <li>Compatible con cualquier plataforma.</li>
+      <li>Seguro y robusto.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Desventajas de XML</h2>
+    <ul>
+      <li>Más pesado que JSON.</li>
+      <li>Procesamiento más lento.</li>
+      <li>Documentos más extensos.</li>
+      <li>Menos eficiente para APIs modernas.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Conclusión</h2>
+    <p>
+      XML sigue siendo una tecnología clave en el intercambio estructurado de información, especialmente en sectores donde se requiere precisión, validación formal y alta fiabilidad. Aunque formatos como JSON han ganado popularidad por su ligereza, XML mantiene su relevancia gracias a su capacidad de estructurar datos complejos y garantizar la interoperabilidad entre sistemas.
+    </p>
+    <p>
+      Su flexibilidad, estandarización y compatibilidad lo convierten en una herramienta indispensable para múltiples industrias, desde el ámbito gubernamental hasta corporativo. XML continúa siendo una solución sólida, robusta y vigente para el manejo e intercambio de datos en entornos profesionales.
+    </p>
+  </div>
+</body>
+</html>
